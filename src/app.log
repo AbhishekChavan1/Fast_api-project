@@ -1,0 +1,380 @@
+2025-10-19 17:53:12,540 - taskm_logger - INFO - Initializing database connection
+2025-10-19 17:54:11,877 - taskm_logger - INFO - Initializing database connection
+2025-10-19 17:54:12,653 - taskm_logger - INFO - Initializing database connection
+2025-10-19 17:54:42,277 - taskm_logger - INFO - Initializing database connection
+2025-10-19 17:55:08,308 - taskm_logger - INFO - Initializing database connection
+2025-10-19 17:55:29,404 - taskm_logger - INFO - Initializing database connection
+2025-10-19 17:55:45,402 - taskm_logger - INFO - Initializing database connection
+2025-10-19 17:56:22,215 - taskm_logger - INFO - Initializing database connection
+2025-10-19 17:56:51,516 - taskm_logger - INFO - Initializing database connection
+2025-10-19 17:57:05,591 - taskm_logger - INFO - Initializing database connection
+2025-10-19 17:57:57,284 - taskm_logger - INFO - Initializing database connection
+2025-10-19 17:58:16,404 - taskm_logger - INFO - Initializing database connection
+2025-10-19 18:11:28,197 - taskm_logger - INFO - Initializing database connection
+2025-10-19 18:14:00,002 - taskm_logger - INFO - Initializing database connection
+2025-10-19 18:14:00,112 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 18:14:00,113 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 18:14:33,279 - taskm_logger - INFO - Service: Fetching all tasks
+2025-10-19 18:14:33,280 - taskm_logger - INFO - Fetched all tasks
+2025-10-19 18:15:19,622 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 18:21:52,597 - taskm_logger - INFO - Initializing database connection
+2025-10-19 18:22:08,044 - taskm_logger - INFO - Initializing database connection
+2025-10-19 18:22:08,165 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 18:22:08,166 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 18:22:50,778 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 18:29:14,016 - taskm_logger - INFO - Initializing database connection
+2025-10-19 18:29:14,134 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 18:29:14,134 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 18:30:52,811 - taskm_logger - INFO - Service: Fetching all tasks
+2025-10-19 18:30:52,812 - taskm_logger - INFO - Fetched all tasks
+2025-10-19 18:30:59,305 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 18:34:08,381 - taskm_logger - INFO - Initializing database connection
+2025-10-19 18:35:32,480 - taskm_logger - INFO - Initializing database connection
+2025-10-19 18:35:32,610 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 18:35:32,610 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 18:37:01,114 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 18:40:04,541 - taskm_logger - INFO - Initializing database connection
+2025-10-19 18:40:04,660 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 18:40:04,660 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 18:40:55,487 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 18:47:23,340 - taskm_logger - INFO - Initializing database connection
+2025-10-19 18:47:23,474 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 18:47:23,474 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 18:48:06,548 - taskm_logger - INFO - Login attempt for email: a@email.com
+2025-10-19 18:48:06,549 - taskm_logger - INFO - User with email a@email.com not found
+2025-10-19 18:48:06,550 - taskm_logger - WARNING - Failed login attempt for email: a@email.com
+2025-10-19 18:49:15,261 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 18:52:48,234 - taskm_logger - INFO - Initializing database connection
+2025-10-19 18:52:48,390 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 18:52:48,391 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 18:53:21,520 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 19:02:01,043 - taskm_logger - INFO - Initializing database connection
+2025-10-19 19:02:01,151 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 19:02:01,151 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 19:02:43,304 - taskm_logger - INFO - Registration attempt for email: a@email.com
+2025-10-19 19:02:43,305 - taskm_logger - INFO - User with email a@email.com not found
+2025-10-19 19:02:43,314 - taskm_logger - ERROR - Registration failed for a@email.com: bcrypt: no backends available -- recommend you install one (e.g. 'pip install bcrypt')
+2025-10-19 19:02:55,150 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 19:03:26,636 - taskm_logger - INFO - Initializing database connection
+2025-10-19 19:03:26,848 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 19:03:26,849 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 19:03:31,307 - taskm_logger - INFO - Registration attempt for email: a@email.com
+2025-10-19 19:03:31,308 - taskm_logger - INFO - User with email a@email.com not found
+2025-10-19 19:03:31,391 - taskm_logger - ERROR - Registration failed for a@email.com: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-10-19 19:03:38,255 - taskm_logger - INFO - Registration attempt for email: a@email.com
+2025-10-19 19:03:38,256 - taskm_logger - INFO - User with email a@email.com not found
+2025-10-19 19:03:38,269 - taskm_logger - ERROR - Registration failed for a@email.com: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-10-19 19:03:57,114 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 19:03:57,990 - taskm_logger - INFO - Initializing database connection
+2025-10-19 19:03:58,169 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 19:03:58,169 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 19:04:39,202 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 19:04:39,992 - taskm_logger - INFO - Initializing database connection
+2025-10-19 19:04:40,111 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 19:04:40,111 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 19:04:46,663 - taskm_logger - INFO - Registration attempt for email: a@email.com
+2025-10-19 19:04:46,665 - taskm_logger - INFO - User with email a@email.com not found
+2025-10-19 19:04:46,680 - taskm_logger - ERROR - Registration failed for a@email.com: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-10-19 19:05:27,433 - taskm_logger - INFO - Registration attempt for email: a@email.com
+2025-10-19 19:05:27,434 - taskm_logger - INFO - User with email a@email.com not found
+2025-10-19 19:05:27,447 - taskm_logger - ERROR - Registration failed for a@email.com: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-10-19 19:05:41,818 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 19:07:58,427 - taskm_logger - INFO - Initializing database connection
+2025-10-19 19:07:58,543 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 19:07:58,543 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 19:08:21,176 - taskm_logger - INFO - Registration attempt for email: a@email.com
+2025-10-19 19:08:21,177 - taskm_logger - INFO - User with email a@email.com not found
+2025-10-19 19:08:21,196 - taskm_logger - ERROR - Registration failed for a@email.com: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-10-19 19:08:27,435 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 19:09:43,178 - taskm_logger - INFO - Initializing database connection
+2025-10-19 19:09:43,295 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 19:09:43,295 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 19:10:15,294 - taskm_logger - INFO - Registration attempt for email: a@email.com
+2025-10-19 19:10:15,295 - taskm_logger - INFO - User with email a@email.com not found
+2025-10-19 19:10:15,315 - taskm_logger - ERROR - Registration failed for a@email.com: password cannot be longer than 72 bytes, truncate manually if necessary (e.g. my_password[:72])
+2025-10-19 19:10:21,393 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 19:12:00,456 - taskm_logger - INFO - Initializing database connection
+2025-10-19 19:12:00,571 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 19:12:00,572 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 19:12:21,974 - taskm_logger - INFO - Registration attempt for email: a@email.com
+2025-10-19 19:12:21,975 - taskm_logger - INFO - User with email a@email.com not found
+2025-10-19 19:12:21,987 - taskm_logger - INFO - Created user with ID: 1
+2025-10-19 19:12:21,991 - taskm_logger - INFO - User registered successfully: a@email.com
+2025-10-19 19:12:22,043 - taskm_logger - INFO - Created access token for user: abvd
+2025-10-19 19:12:22,126 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:12:22,128 - taskm_logger - INFO - Service: Fetching all tasks
+2025-10-19 19:12:22,131 - taskm_logger - INFO - Fetched all tasks
+2025-10-19 19:12:38,016 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:12:39,427 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:12:47,405 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:13:17,059 - taskm_logger - INFO - Login attempt for email: a@email.com
+2025-10-19 19:13:17,060 - taskm_logger - INFO - Fetched user with email: a@email.com
+2025-10-19 19:13:17,061 - taskm_logger - INFO - Created access token for user: abvd
+2025-10-19 19:13:17,061 - taskm_logger - INFO - User abvd logged in successfully
+2025-10-19 19:13:17,103 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:13:17,106 - taskm_logger - INFO - Service: Fetching all tasks
+2025-10-19 19:13:17,109 - taskm_logger - INFO - Fetched all tasks
+2025-10-19 19:13:21,057 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:13:27,910 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 19:16:21,919 - taskm_logger - INFO - Initializing database connection
+2025-10-19 19:16:22,027 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 19:16:22,028 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 19:16:25,686 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:16:25,687 - taskm_logger - INFO - Service: Fetching all tasks
+2025-10-19 19:16:25,688 - taskm_logger - INFO - Fetched all tasks
+2025-10-19 19:16:34,114 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:16:34,115 - taskm_logger - INFO - Service: Creating task with title 'django'
+2025-10-19 19:16:34,118 - taskm_logger - INFO - Created task with ID: 1
+2025-10-19 19:17:04,776 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:17:04,777 - taskm_logger - INFO - Service: Creating task with title 'fast api'
+2025-10-19 19:17:04,778 - taskm_logger - INFO - Created task with ID: 2
+2025-10-19 19:17:07,212 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:17:07,213 - taskm_logger - INFO - Service: Updating task with ID 2
+2025-10-19 19:17:07,214 - taskm_logger - INFO - Modified task with ID: 2
+2025-10-19 19:17:07,214 - taskm_logger - INFO - Fetched task with ID: 2
+2025-10-19 19:17:10,234 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:17:10,235 - taskm_logger - INFO - Service: Updating task with ID 2
+2025-10-19 19:17:10,236 - taskm_logger - INFO - Modified task with ID: 2
+2025-10-19 19:17:10,236 - taskm_logger - INFO - Fetched task with ID: 2
+2025-10-19 19:17:13,707 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:17:13,709 - taskm_logger - INFO - Service: Updating task with ID 2
+2025-10-19 19:17:13,709 - taskm_logger - INFO - Modified task with ID: 2
+2025-10-19 19:17:13,710 - taskm_logger - INFO - Fetched task with ID: 2
+2025-10-19 19:17:25,890 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:17:25,892 - taskm_logger - INFO - Service: Creating task with title 'html'
+2025-10-19 19:17:25,893 - taskm_logger - INFO - Created task with ID: 3
+2025-10-19 19:17:28,935 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:17:28,936 - taskm_logger - INFO - Service: Updating task with ID 3
+2025-10-19 19:17:28,936 - taskm_logger - INFO - Modified task with ID: 3
+2025-10-19 19:17:28,937 - taskm_logger - INFO - Fetched task with ID: 3
+2025-10-19 19:17:33,254 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:17:33,255 - taskm_logger - INFO - Service: Deleting task with ID 3
+2025-10-19 19:17:33,256 - taskm_logger - INFO - Fetched task with ID: 3
+2025-10-19 19:17:33,256 - taskm_logger - INFO - Deleted task with ID: 3
+2025-10-19 19:17:33,257 - taskm_logger - INFO - Creating history entry for task_id: 3
+2025-10-19 19:19:04,690 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:19:04,691 - taskm_logger - INFO - Service: Creating task with title 'power bi'
+2025-10-19 19:19:04,692 - taskm_logger - INFO - Created task with ID: 4
+2025-10-19 19:19:52,345 - taskm_logger - INFO - Registration attempt for email: lo@email.com
+2025-10-19 19:19:52,346 - taskm_logger - INFO - User with email lo@email.com not found
+2025-10-19 19:19:52,356 - taskm_logger - INFO - Created user with ID: 2
+2025-10-19 19:19:52,357 - taskm_logger - INFO - User registered successfully: lo@email.com
+2025-10-19 19:19:52,358 - taskm_logger - INFO - Created access token for user: lor
+2025-10-19 19:19:52,367 - taskm_logger - INFO - Authenticated user: lor
+2025-10-19 19:19:52,368 - taskm_logger - INFO - Service: Fetching all tasks
+2025-10-19 19:19:52,369 - taskm_logger - INFO - Fetched all tasks
+2025-10-19 19:20:00,454 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 19:21:50,860 - taskm_logger - INFO - Initializing database connection
+2025-10-19 19:21:50,954 - taskm_logger - INFO - Starting Task Manager API...
+2025-10-19 19:21:50,954 - taskm_logger - INFO - Using SECRET_KEY: your_***
+2025-10-19 19:22:15,108 - taskm_logger - INFO - Login attempt for email: a@email.com
+2025-10-19 19:22:15,110 - taskm_logger - INFO - Fetched user with email: a@email.com
+2025-10-19 19:22:15,144 - taskm_logger - INFO - Created access token for user: abvd
+2025-10-19 19:22:15,145 - taskm_logger - INFO - User abvd logged in successfully
+2025-10-19 19:22:15,184 - taskm_logger - INFO - Authenticated user: abvd
+2025-10-19 19:22:15,188 - taskm_logger - INFO - Fetched all users
+2025-10-19 19:22:15,191 - taskm_logger - INFO - Service: Fetching tasks for owner ID 1
+2025-10-19 19:22:15,193 - taskm_logger - INFO - Fetched tasks for owner ID: 1
+2025-10-19 19:22:50,496 - taskm_logger - INFO - Registration attempt for email: m@email.com
+2025-10-19 19:22:50,497 - taskm_logger - INFO - User with email m@email.com not found
+2025-10-19 19:22:50,507 - taskm_logger - INFO - Created user with ID: 3
+2025-10-19 19:22:50,507 - taskm_logger - INFO - User registered successfully: m@email.com
+2025-10-19 19:22:50,508 - taskm_logger - INFO - Created access token for user: mor
+2025-10-19 19:22:50,515 - taskm_logger - INFO - Authenticated user: mor
+2025-10-19 19:22:50,517 - taskm_logger - INFO - Fetched all users
+2025-10-19 19:22:50,518 - taskm_logger - INFO - Service: Fetching tasks for owner ID 3
+2025-10-19 19:22:50,519 - taskm_logger - INFO - Fetched tasks for owner ID: 3
+2025-10-19 19:23:01,667 - taskm_logger - INFO - Shutting down Task Manager API...
+2025-10-19 19:27:07,753 - taskm_logger - INFO - Initializing database connection
+2025-10-19 19:27:07,843 - taskm_logger - INFO - User with email testuser_21440@example.com not found
+2025-10-19 19:27:07,847 - taskm_logger - INFO - Created user with ID: 4
+2025-10-19 19:27:07,852 - taskm_logger - INFO - Created task with ID: 5
+2025-10-19 19:27:07,853 - taskm_logger - INFO - Fetched user with email: testuser_21440@example.com
+2025-10-19 19:27:07,859 - taskm_logger - INFO - Created task with ID: 6
+2025-10-19 19:27:07,864 - taskm_logger - INFO - Fetched user with email: testuser_21440@example.com
+2025-10-19 19:27:07,868 - taskm_logger - INFO - Created task with ID: 7
+2025-10-19 19:27:07,870 - taskm_logger - INFO - Fetched user with email: testuser_21440@example.com
+2025-10-19 19:27:07,874 - taskm_logger - INFO - Created task with ID: 8
+2025-10-19 19:27:07,875 - taskm_logger - INFO - Fetched task with ID: 8
+2025-10-19 19:27:07,877 - taskm_logger - WARNING - Task with ID 999999 not found
+2025-10-19 19:27:07,879 - taskm_logger - INFO - Fetched user with email: testuser_21440@example.com
+2025-10-19 19:27:07,884 - taskm_logger - INFO - Created task with ID: 9
+2025-10-19 19:27:07,888 - taskm_logger - INFO - Created task with ID: 10
+2025-10-19 19:27:07,889 - taskm_logger - INFO - Fetched all tasks
+2025-10-19 19:27:07,891 - taskm_logger - INFO - Fetched user with email: testuser_21440@example.com
+2025-10-19 19:27:07,892 - taskm_logger - INFO - User with email testuser2_21440@example.com not found
+2025-10-19 19:27:07,896 - taskm_logger - INFO - Created user with ID: 5
+2025-10-19 19:27:07,899 - taskm_logger - INFO - Created task with ID: 11
+2025-10-19 19:27:07,902 - taskm_logger - INFO - Created task with ID: 12
+2025-10-19 19:27:07,904 - taskm_logger - INFO - Created task with ID: 13
+2025-10-19 19:27:07,905 - taskm_logger - INFO - Fetched tasks for owner ID: 4
+2025-10-19 19:27:08,008 - taskm_logger - INFO - Fetched user with email: testuser_21440@example.com
+2025-10-19 19:27:08,013 - taskm_logger - INFO - Created task with ID: 14
+2025-10-19 19:27:08,016 - taskm_logger - INFO - Modified task with ID: 14
+2025-10-19 19:27:08,017 - taskm_logger - INFO - Fetched task with ID: 14
+2025-10-19 19:27:08,018 - taskm_logger - INFO - Fetched user with email: testuser_21440@example.com
+2025-10-19 19:27:08,023 - taskm_logger - INFO - Created task with ID: 15
+2025-10-19 19:27:08,032 - taskm_logger - INFO - Modified task with ID: 15
+2025-10-19 19:27:08,033 - taskm_logger - INFO - Fetched task with ID: 15
+2025-10-19 19:27:08,036 - taskm_logger - INFO - Fetched user with email: testuser_21440@example.com
+2025-10-19 19:27:08,040 - taskm_logger - INFO - Created task with ID: 16
+2025-10-19 19:27:08,047 - taskm_logger - INFO - Modified task with ID: 16
+2025-10-19 19:27:08,048 - taskm_logger - INFO - Fetched task with ID: 16
+2025-10-19 19:27:08,050 - taskm_logger - INFO - Fetched user with email: testuser_21440@example.com
+2025-10-19 19:27:08,051 - taskm_logger - WARNING - Task with ID 999999 not found
+2025-10-19 19:27:08,053 - taskm_logger - INFO - Fetched user with email: testuser_21440@example.com
+2025-10-19 19:27:08,057 - taskm_logger - INFO - Created task with ID: 17
+2025-10-19 19:27:08,058 - taskm_logger - INFO - Fetched task with ID: 17
+2025-10-19 19:27:08,063 - taskm_logger - INFO - Deleted task with ID: 17
+2025-10-19 19:27:08,063 - taskm_logger - INFO - Creating history entry for task_id: 17
+2025-10-19 19:27:08,064 - taskm_logger - WARNING - Task with ID 17 not found
+2025-10-19 19:27:08,066 - taskm_logger - WARNING - Task with ID 999999 not found
+2025-10-19 19:27:08,068 - taskm_logger - INFO - Fetched user with email: testuser_21440@example.com
+2025-10-19 19:27:08,070 - taskm_logger - INFO - Created task with ID: 18
+2025-10-19 19:27:08,072 - taskm_logger - INFO - Fetched user with email: testuser_21440@example.com
+2025-10-19 19:27:08,076 - taskm_logger - INFO - Created task with ID: 19
+2025-10-19 19:27:08,081 - taskm_logger - INFO - Modified task with ID: 19
+2025-10-19 19:27:08,081 - taskm_logger - INFO - Fetched task with ID: 19
+2025-10-19 19:27:08,084 - taskm_logger - INFO - Modified task with ID: 19
+2025-10-19 19:27:08,084 - taskm_logger - INFO - Fetched task with ID: 19
+2025-10-19 19:27:08,086 - taskm_logger - INFO - Fetched user with email: testuser_21440@example.com
+2025-10-19 19:27:08,086 - taskm_logger - INFO - Fetched user with email: testuser2_21440@example.com
+2025-10-19 19:27:08,089 - taskm_logger - INFO - Created task with ID: 20
+2025-10-19 19:27:08,094 - taskm_logger - INFO - Created task with ID: 21
+2025-10-19 19:27:08,095 - taskm_logger - INFO - Fetched tasks for owner ID: 4
+2025-10-19 19:27:08,095 - taskm_logger - INFO - Fetched tasks for owner ID: 5
+2025-10-19 19:27:35,605 - taskm_logger - INFO - Initializing database connection
+2025-10-19 19:27:35,716 - taskm_logger - INFO - Created user with ID: 6
+2025-10-19 19:27:35,722 - taskm_logger - INFO - Created user with ID: 7
+2025-10-19 19:27:35,728 - taskm_logger - INFO - Created user with ID: 8
+2025-10-19 19:27:35,731 - taskm_logger - INFO - Created user with ID: 9
+2025-10-19 19:27:35,843 - taskm_logger - INFO - Created user with ID: 10
+2025-10-19 19:27:35,843 - taskm_logger - INFO - Fetched user with email: exists_15928@example.com
+2025-10-19 19:27:35,845 - taskm_logger - INFO - User with email nonexistent@example.com not found
+2025-10-19 19:27:35,851 - taskm_logger - INFO - Created user with ID: 11
+2025-10-19 19:27:35,854 - taskm_logger - INFO - Created user with ID: 12
+2025-10-19 19:27:35,854 - taskm_logger - INFO - Fetched all users
+2025-10-19 19:27:35,859 - taskm_logger - INFO - Created user with ID: 13
+2025-10-19 19:27:35,859 - taskm_logger - INFO - Fetched user with email: loginuser_15928@example.com
+2025-10-19 19:27:35,864 - taskm_logger - INFO - Created user with ID: 14
+2025-10-19 19:27:35,865 - taskm_logger - INFO - Fetched user with email: inactivelogin_15928@example.com
+2025-10-19 19:27:35,870 - taskm_logger - INFO - Created user with ID: 15
+2025-10-19 19:27:35,870 - taskm_logger - ERROR - Failed to create user: UNIQUE constraint failed: user.username
+2025-10-19 19:27:35,874 - taskm_logger - INFO - Created user with ID: 16
+2025-10-19 19:27:35,875 - taskm_logger - INFO - Fetched user with email: hashtest_15928@example.com
+2025-10-19 19:30:04,724 - taskm_logger - INFO - Initializing database connection
+2025-10-19 19:30:05,050 - taskm_logger - INFO - Registration attempt for email: apiuser_22480@example.com
+2025-10-19 19:30:05,051 - taskm_logger - INFO - User with email apiuser_22480@example.com not found
+2025-10-19 19:30:05,056 - taskm_logger - INFO - Created user with ID: 17
+2025-10-19 19:30:05,056 - taskm_logger - INFO - User registered successfully: apiuser_22480@example.com
+2025-10-19 19:30:05,064 - taskm_logger - INFO - Created access token for user: apiuser_22480
+2025-10-19 19:30:05,069 - taskm_logger - INFO - Registration attempt for email: duplicate_22480@example.com
+2025-10-19 19:30:05,070 - taskm_logger - INFO - User with email duplicate_22480@example.com not found
+2025-10-19 19:30:05,073 - taskm_logger - INFO - Created user with ID: 18
+2025-10-19 19:30:05,073 - taskm_logger - INFO - User registered successfully: duplicate_22480@example.com
+2025-10-19 19:30:05,073 - taskm_logger - INFO - Created access token for user: dupuser_22480
+2025-10-19 19:30:05,076 - taskm_logger - INFO - Registration attempt for email: duplicate_22480@example.com
+2025-10-19 19:30:05,076 - taskm_logger - INFO - Fetched user with email: duplicate_22480@example.com
+2025-10-19 19:30:05,077 - taskm_logger - WARNING - Registration failed - email already exists: duplicate_22480@example.com
+2025-10-19 19:30:05,088 - taskm_logger - INFO - Created user with ID: 19
+2025-10-19 19:30:05,092 - taskm_logger - INFO - Login attempt for email: loginuser_22480@example.com
+2025-10-19 19:30:05,093 - taskm_logger - INFO - Fetched user with email: loginuser_22480@example.com
+2025-10-19 19:30:05,093 - taskm_logger - INFO - Created access token for user: loginuser_22480
+2025-10-19 19:30:05,093 - taskm_logger - INFO - User loginuser_22480 logged in successfully
+2025-10-19 19:30:05,101 - taskm_logger - INFO - Created user with ID: 20
+2025-10-19 19:30:05,105 - taskm_logger - INFO - Login attempt for email: wrongpass_22480@example.com
+2025-10-19 19:30:05,105 - taskm_logger - INFO - Fetched user with email: wrongpass_22480@example.com
+2025-10-19 19:30:05,106 - taskm_logger - WARNING - Failed login attempt for email: wrongpass_22480@example.com
+2025-10-19 19:30:05,110 - taskm_logger - INFO - Login attempt for email: nonexistent@example.com
+2025-10-19 19:30:05,111 - taskm_logger - INFO - User with email nonexistent@example.com not found
+2025-10-19 19:30:05,111 - taskm_logger - WARNING - Failed login attempt for email: nonexistent@example.com
+2025-10-19 19:30:05,116 - taskm_logger - INFO - Registration attempt for email: taskuser_22480@example.com
+2025-10-19 19:30:05,116 - taskm_logger - INFO - User with email taskuser_22480@example.com not found
+2025-10-19 19:30:05,120 - taskm_logger - INFO - Created user with ID: 21
+2025-10-19 19:30:05,120 - taskm_logger - INFO - User registered successfully: taskuser_22480@example.com
+2025-10-19 19:30:05,120 - taskm_logger - INFO - Created access token for user: taskuser_22480
+2025-10-19 19:30:05,124 - taskm_logger - INFO - Authenticated user: taskuser_22480
+2025-10-19 19:30:05,125 - taskm_logger - INFO - Fetched all users
+2025-10-19 19:30:05,125 - taskm_logger - INFO - Service: Creating task with title 'Test Task from API'
+2025-10-19 19:30:05,128 - taskm_logger - INFO - Created task with ID: 22
+2025-10-19 19:30:05,139 - taskm_logger - INFO - Registration attempt for email: taskuser_22480@example.com
+2025-10-19 19:30:05,139 - taskm_logger - INFO - Fetched user with email: taskuser_22480@example.com
+2025-10-19 19:30:05,139 - taskm_logger - WARNING - Registration failed - email already exists: taskuser_22480@example.com
+2025-10-19 19:30:05,272 - taskm_logger - INFO - Registration attempt for email: taskuser_22480@example.com
+2025-10-19 19:30:05,273 - taskm_logger - INFO - Fetched user with email: taskuser_22480@example.com
+2025-10-19 19:30:05,273 - taskm_logger - WARNING - Registration failed - email already exists: taskuser_22480@example.com
+2025-10-19 19:30:05,286 - taskm_logger - INFO - Registration attempt for email: taskuser_22480@example.com
+2025-10-19 19:30:05,287 - taskm_logger - INFO - Fetched user with email: taskuser_22480@example.com
+2025-10-19 19:30:05,287 - taskm_logger - WARNING - Registration failed - email already exists: taskuser_22480@example.com
+2025-10-19 19:30:05,300 - taskm_logger - INFO - Registration attempt for email: taskuser_22480@example.com
+2025-10-19 19:30:05,300 - taskm_logger - INFO - Fetched user with email: taskuser_22480@example.com
+2025-10-19 19:30:05,300 - taskm_logger - WARNING - Registration failed - email already exists: taskuser_22480@example.com
+2025-10-19 19:30:05,335 - taskm_logger - INFO - Registration attempt for email: taskuser_22480@example.com
+2025-10-19 19:30:05,336 - taskm_logger - INFO - Fetched user with email: taskuser_22480@example.com
+2025-10-19 19:30:05,336 - taskm_logger - WARNING - Registration failed - email already exists: taskuser_22480@example.com
+2025-10-19 19:30:05,356 - taskm_logger - INFO - Registration attempt for email: taskuser_22480@example.com
+2025-10-19 19:30:05,356 - taskm_logger - INFO - Fetched user with email: taskuser_22480@example.com
+2025-10-19 19:30:05,357 - taskm_logger - WARNING - Registration failed - email already exists: taskuser_22480@example.com
+2025-10-19 19:30:05,372 - taskm_logger - INFO - Registration attempt for email: taskuser_22480@example.com
+2025-10-19 19:30:05,372 - taskm_logger - INFO - Fetched user with email: taskuser_22480@example.com
+2025-10-19 19:30:05,372 - taskm_logger - WARNING - Registration failed - email already exists: taskuser_22480@example.com
+2025-10-19 19:30:05,388 - taskm_logger - INFO - Registration attempt for email: taskuser_22480@example.com
+2025-10-19 19:30:05,388 - taskm_logger - INFO - Fetched user with email: taskuser_22480@example.com
+2025-10-19 19:30:05,388 - taskm_logger - WARNING - Registration failed - email already exists: taskuser_22480@example.com
+2025-10-19 19:30:05,403 - taskm_logger - INFO - Registration attempt for email: workflow_22480@example.com
+2025-10-19 19:30:05,403 - taskm_logger - INFO - User with email workflow_22480@example.com not found
+2025-10-19 19:30:05,407 - taskm_logger - INFO - Created user with ID: 22
+2025-10-19 19:30:05,407 - taskm_logger - INFO - User registered successfully: workflow_22480@example.com
+2025-10-19 19:30:05,408 - taskm_logger - INFO - Created access token for user: workflow_22480
+2025-10-19 19:30:05,411 - taskm_logger - INFO - Authenticated user: workflow_22480
+2025-10-19 19:30:05,411 - taskm_logger - INFO - Fetched all users
+2025-10-19 19:30:05,412 - taskm_logger - INFO - Service: Creating task with title 'Workflow Task 0'
+2025-10-19 19:30:05,415 - taskm_logger - INFO - Created task with ID: 23
+2025-10-19 19:30:05,420 - taskm_logger - INFO - Authenticated user: workflow_22480
+2025-10-19 19:30:05,420 - taskm_logger - INFO - Fetched all users
+2025-10-19 19:30:05,421 - taskm_logger - INFO - Service: Creating task with title 'Workflow Task 1'
+2025-10-19 19:30:05,424 - taskm_logger - INFO - Created task with ID: 24
+2025-10-19 19:30:05,427 - taskm_logger - INFO - Authenticated user: workflow_22480
+2025-10-19 19:30:05,428 - taskm_logger - INFO - Fetched all users
+2025-10-19 19:30:05,428 - taskm_logger - INFO - Service: Creating task with title 'Workflow Task 2'
+2025-10-19 19:30:05,433 - taskm_logger - INFO - Created task with ID: 25
+2025-10-19 19:30:05,439 - taskm_logger - INFO - Authenticated user: workflow_22480
+2025-10-19 19:30:05,439 - taskm_logger - INFO - Fetched all users
+2025-10-19 19:30:05,439 - taskm_logger - INFO - Service: Fetching tasks for owner ID 22
+2025-10-19 19:30:05,440 - taskm_logger - INFO - Fetched tasks for owner ID: 22
+2025-10-19 19:30:05,443 - taskm_logger - INFO - Authenticated user: workflow_22480
+2025-10-19 19:30:05,444 - taskm_logger - INFO - Fetched all users
+2025-10-19 19:30:05,444 - taskm_logger - INFO - Service: Fetching task with ID 23
+2025-10-19 19:30:05,445 - taskm_logger - INFO - Fetched task with ID: 23
+2025-10-19 19:30:05,445 - taskm_logger - INFO - Service: Updating task with ID 23
+2025-10-19 19:30:05,449 - taskm_logger - INFO - Modified task with ID: 23
+2025-10-19 19:30:05,450 - taskm_logger - INFO - Fetched task with ID: 23
+2025-10-19 19:30:05,453 - taskm_logger - INFO - Authenticated user: workflow_22480
+2025-10-19 19:30:05,454 - taskm_logger - INFO - Fetched all users
+2025-10-19 19:30:05,454 - taskm_logger - INFO - Service: Fetching task with ID 24
+2025-10-19 19:30:05,454 - taskm_logger - INFO - Fetched task with ID: 24
+2025-10-19 19:30:05,454 - taskm_logger - INFO - Service: Deleting task with ID 24
+2025-10-19 19:30:05,454 - taskm_logger - INFO - Fetched task with ID: 24
+2025-10-19 19:30:05,457 - taskm_logger - INFO - Deleted task with ID: 24
+2025-10-19 19:30:05,457 - taskm_logger - INFO - Creating history entry for task_id: 24
+2025-10-19 19:30:05,461 - taskm_logger - INFO - Authenticated user: workflow_22480
+2025-10-19 19:30:05,462 - taskm_logger - INFO - Fetched all users
+2025-10-19 19:30:05,462 - taskm_logger - INFO - Service: Fetching tasks for owner ID 22
+2025-10-19 19:30:05,462 - taskm_logger - INFO - Fetched tasks for owner ID: 22
+2025-10-19 19:30:05,467 - taskm_logger - INFO - Registration attempt for email: relogin_22480@example.com
+2025-10-19 19:30:05,467 - taskm_logger - INFO - User with email relogin_22480@example.com not found
+2025-10-19 19:30:05,470 - taskm_logger - INFO - Created user with ID: 23
+2025-10-19 19:30:05,470 - taskm_logger - INFO - User registered successfully: relogin_22480@example.com
+2025-10-19 19:30:05,470 - taskm_logger - INFO - Created access token for user: relogin_22480
+2025-10-19 19:30:05,473 - taskm_logger - INFO - Login attempt for email: relogin_22480@example.com
+2025-10-19 19:30:05,473 - taskm_logger - INFO - Fetched user with email: relogin_22480@example.com
+2025-10-19 19:30:05,473 - taskm_logger - INFO - Created access token for user: relogin_22480
+2025-10-19 19:30:05,473 - taskm_logger - INFO - User relogin_22480 logged in successfully
+2025-10-19 19:30:05,477 - taskm_logger - INFO - Authenticated user: relogin_22480
+2025-10-19 19:30:05,477 - taskm_logger - INFO - Fetched all users
+2025-10-19 19:30:05,477 - taskm_logger - INFO - Service: Creating task with title 'Task 1'
+2025-10-19 19:30:05,481 - taskm_logger - INFO - Created task with ID: 26
+2025-10-19 19:30:05,487 - taskm_logger - INFO - Authenticated user: relogin_22480
+2025-10-19 19:30:05,487 - taskm_logger - INFO - Fetched all users
+2025-10-19 19:30:05,488 - taskm_logger - INFO - Service: Fetching tasks for owner ID 23
+2025-10-19 19:30:05,488 - taskm_logger - INFO - Fetched tasks for owner ID: 23
